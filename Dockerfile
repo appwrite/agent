@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright/python:v1.54.0-jammy@sha256:2430848b40af48b6d616a239f6a09ed27c7ff9bd983f0771f33914b191530c92
+FROM mcr.microsoft.com/playwright/python:v1.66.1-jammy@sha256:2e238ef186d3563a6caba07252617715a7e315fe152fe021d20fde3bccb66391
 
 ARG AGENT_BUILD_ID=dev
 ARG AGENT_BUILD_TIME=unknown
